@@ -1,2 +1,1 @@
-#hiiiiiii
 print("Hello, World!")
