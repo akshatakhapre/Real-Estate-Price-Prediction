@@ -11,3 +11,10 @@ Real Estate Price Prediction
 3. Recommender System Module
 4. Insigths Module
 5. Deployment
+
+
+cd C:\Projects\Python_Basics
+python -m streamlit run home.py
+
+Flat - 3000
+houses - 1000
