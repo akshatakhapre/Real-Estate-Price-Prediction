@@ -2,4 +2,6 @@
 .env
 venv312/
 __pycache__/
+*.pkl
+*.pyc
 *.pyc
